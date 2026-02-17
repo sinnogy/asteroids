@@ -1,0 +1,21 @@
+# === Betriebssystem-Dateien ===
+# macOS legt diese unsichtbar an — enthalten Ordner-Metadaten, nicht relevant fürs Projekt
+.DS_Store
+Thumbs.db
+
+# === Secrets / Umgebungsvariablen ===
+# Falls du jemals API-Keys, Passwörter oder Konfiguration brauchst,
+# gehören die in .env-Dateien — und die dürfen NIE ins Repository
+.env
+.env.local
+.env.production
+
+# === Editor/IDE-Konfiguration ===
+# Persönliche Einstellungen deines Editors — jeder Entwickler hat eigene
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# === Node/Package Manager (falls du später welche brauchst) ===
+node_modules/
